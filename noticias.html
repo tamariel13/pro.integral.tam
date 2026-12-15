@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noticias - Alba Beauty</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header id="cabecera">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.png" alt="Logo Alba Beauty" width="45" height="45" class="object-fit-contain">
+                    <strong>Alba Beauty</strong>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html"><i class="bi bi-house-door me-1"></i>Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html"><i class="bi bi-person-circle me-1"></i>Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tienda.html"><i class="bi bi-shop me-1"></i>Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contactos.html"><i class="bi bi-person-lines-fill me-1"></i>Contactos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html"><i class="bi bi-file-earmark me-1"></i>Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="noticias.html"><i class="bi bi-newspaper me-1"></i>Noticias</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Buscar servicio o producto" aria-label="Buscar">
+                        <button class="btn btn-outline-success" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section class="container my-5">
+        <div class="text-center mb-5">
+            <h1 class="fw-bold text-uppercase mb-2">NOVEDADES Y ANUNCIOS DEL SISTEMA</h1>
+            <p class="text-muted mx-auto mb-0" style="max-width: 720px;">
+                Mantente informado sobre talleres, estado de envíos y comunicados del local.
+            </p>
+        </div>
+
+        <div class="row g-4 align-items-start">
+            <div class="col-12 col-lg-7">
+                <h2 class="h4 fw-bold mb-3">Alertas Categorizadas (Tabs)</h2>
+
+                <ul class="nav nav-tabs" id="alertasTab" role="tablist">
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link active small" id="todas-tab" data-bs-toggle="tab" data-bs-target="#todas-pane" type="button" role="tab" aria-controls="todas-pane" aria-selected="true">
+                            <i class="bi bi-list-ul me-1"></i>Todas (3)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link small text-success" id="exito-tab" data-bs-toggle="tab" data-bs-target="#exito-pane" type="button" role="tab" aria-controls="exito-pane" aria-selected="false">
+                            <i class="bi bi-check-circle-fill me-1"></i>Éxito (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link small text-danger" id="critico-tab" data-bs-toggle="tab" data-bs-target="#critico-pane" type="button" role="tab" aria-controls="critico-pane" aria-selected="false">
+                            <i class="bi bi-exclamation-triangle-fill me-1"></i>Crítico (1)
+                        </button>
+                    </li>
+                    <li class="nav-item" role="presentation">
+                        <button class="nav-link small text-warning" id="aviso-tab" data-bs-toggle="tab" data-bs-target="#aviso-pane" type="button" role="tab" aria-controls="aviso-pane" aria-selected="false">
+                            <i class="bi bi-gear-fill me-1"></i>Aviso (1)
+                        </button>
+                    </li>
+                </ul>
+
+                <div class="tab-content border border-top-0 rounded-bottom p-4 bg-white shadow-sm" id="alertasTabContent">
+                    <!-- Tab: Todas -->
+                    <div class="tab-pane fade show active" id="todas-pane" role="tabpanel" aria-labelledby="todas-tab" tabindex="0">
+                        <h3 class="h6 fw-bold mb-3">Registro Completo de Avisos</h3>
+
+                        <div class="alert alert-success small mb-3" role="alert">
+                            <strong>[Éxito]</strong> Nueva reposición de kits de limpieza facial y sérums disponible en tienda y pedidos online.
+                        </div>
+
+                        <div class="alert alert-danger small mb-3" role="alert">
+                            <strong>[Crítico]</strong> Retraso temporal en rutas de reparto por alta demanda de temporada. Estamos coordinando entregas prioritarias.
+                        </div>
+
+                        <div class="alert alert-warning small mb-0" role="alert">
+                            <strong>[Aviso]</strong> La agenda de asesorías y reservas tendrá mantenimiento programado este fin de semana.
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="exito-pane" role="tabpanel" aria-labelledby="exito-tab" tabindex="0">
+                        <h3 class="h6 fw-bold mb-3">Avisos de Éxito</h3>
+                        <div class="alert alert-success small mb-0" role="alert">
+                            <strong>[Éxito]</strong> Nueva reposición de kits de limpieza facial y sérums disponible en tienda y pedidos online.
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="critico-pane" role="tabpanel" aria-labelledby="critico-tab" tabindex="0">
+                        <h3 class="h6 fw-bold mb-3">Avisos Críticos</h3>
+                        <div class="alert alert-danger small mb-0" role="alert">
+                            <strong>[Crítico]</strong> Retraso temporal en rutas de reparto por alta demanda de temporada. Estamos coordinando entregas prioritarias.
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="aviso-pane" role="tabpanel" aria-labelledby="aviso-tab" tabindex="0">
+                        <h3 class="h6 fw-bold mb-3">Avisos Generales</h3>
+                        <div class="alert alert-warning small mb-0" role="alert">
+                            <strong>[Aviso]</strong> La agenda de asesorías y reservas tendrá mantenimiento programado este fin de semana.
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-12 col-lg-5">
+                <h2 class="h4 fw-bold mb-3">Novedades Frecuentes (Acordeón)</h2>
+
+                <div class="accordion shadow-sm" id="acordeonNovedades">
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#novedad1" aria-expanded="true" aria-controls="novedad1">
+                                ¿Cuándo es el próximo taller de Skincare y Automaquillaje?
+                            </button>
+                        </h3>
+                        <div id="novedad1" class="accordion-collapse collapse show" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                El próximo encuentro presencial se llevará a cabo el <strong>18 de Diciembre</strong> en nuestro espacio principal. Revisa nuestro blog para conocer los temas y detalles.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#novedad2" aria-expanded="false" aria-controls="novedad2">
+                                ¿Cómo reporto un problema o consulta con mi pedido?
+                            </button>
+                        </h3>
+                        <div id="novedad2" class="accordion-collapse collapse" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                Escríbenos desde la sección de <strong>Contactos</strong> indicando tu nombre y el producto consultado para recibir atención directa.
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item">
+                        <h3 class="accordion-header">
+                            <button class="accordion-button collapsed small fw-semibold" type="button" data-bs-toggle="collapse" data-bs-target="#novedad3" aria-expanded="false" aria-controls="novedad3">
+                                ¿Hay novedades y kits especiales de fin de año?
+                            </button>
+                        </h3>
+                        <div id="novedad3" class="accordion-collapse collapse" data-bs-parent="#acordeonNovedades">
+                            <div class="accordion-body small text-muted">
+                                Sí, contamos con sets seleccionados para regalo y cuidado facial diario disponibles en nuestra sección de <strong>Tienda</strong>.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Alba Beauty. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alba Beauty - Principal</title>
+    <link rel="icon" type="image/png" href="img/logo.png">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+</head>
+<body>
+    <header id="cabecera">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary border-bottom">
+            <div class="container">
+                <a class="navbar-brand d-flex align-items-center gap-2" href="index.html">
+                    <img src="img/logo.png" alt="Logo Alba Beauty" width="45" height="45" class="object-fit-contain">
+                    <strong>Alba Beauty</strong>
+                </a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Menú de navegación">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html"><i class="bi bi-house-door me-1"></i>Inicio</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="nosotros.html"><i class="bi bi-person-circle me-1"></i>Nosotros</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="tienda.html"><i class="bi bi-shop me-1"></i>Tienda</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="contactos.html"><i class="bi bi-person-lines-fill me-1"></i>Contactos</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="blog.html"><i class="bi bi-file-earmark me-1"></i>Blog</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="noticias.html"><i class="bi bi-person-lines-fill me-1"></i>Noticias</a>
+                        </li>
+                    </ul>
+                    <form class="d-flex" role="search">
+                        <input class="form-control me-2" type="search" placeholder="Buscar servicio o producto" aria-label="Buscar">
+                        <button class="btn btn-outline-success" type="submit">Buscar</button>
+                    </form>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <section id="carrusel">
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel">
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <img src="img/banner1.jpg" class="d-block w-100 banner-img" alt="Banner 1">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/banner2.jpg" class="d-block w-100 banner-img" alt="Banner 2">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/banner3.jpg" class="d-block w-100 banner-img" alt="Banner 3">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/banner4.jpg" class="d-block w-100 banner-img" alt="Banner 4">
+                </div>
+                <div class="carousel-item">
+                    <img src="img/banner5.jpg" class="d-block w-100 banner-img" alt="Banner 5">
+                </div>
+            </div>
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="visually-hidden">Siguiente</span>
+            </button>
+        </div>
+    </section>
+
+    <main class="container my-5" id="contenido">
+        <div class="text-center mb-4">
+            <h1>Alba Beauty</h1>
+            <p class="text-muted">Fórmulas suaves, ingredientes conscientes y rituales diarios para tu piel.</p>
+            <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+                <a href="contactos.html" class="btn btn-success">
+                    <i class="bi bi-chat-dots me-2"></i>Escríbenos
+                </a>
+                <a href="nosotros.html" class="btn btn-outline-secondary">
+                    <i class="bi bi-clock me-2"></i>Conoce más de nuestra historia
+                </a>
+            </div>
+        </div>
+
+        <div class="row g-4 my-4 align-items-stretch">
+            <div class="col-12 col-md-5">
+                <div class="h-100 border border-2 rounded-3 p-4 text-center d-flex flex-column justify-content-center align-items-center">
+                    <i class="bi bi-award-fill text-warning display-1 mb-3" id="medalla"></i>
+                    <h2 class="h4">Productos de Calidad</h2>
+                    <p class="mb-0 text-muted">Fórmulas suaves, ingredientes conscientes y rituales diarios para tu piel.</p>
+                </div>
+            </div>
+            <div class="col-12 col-md-5">
+                <div class="h-100 border border-2 rounded-3 p-4 bg-dark text-white d-flex flex-column justify-content-center">
+                    <span class="text-warning fw-semibold small text-uppercase">Promoción de temporada</span>
+                    <h2 class="mt-1">Kit Rutina Diaria</h2>
+                    <p class="text-light">Todo lo que necesitas para limpiar, hidratar y cuidar tu piel mañana y noche.</p>
+                    <div class="btn-group mt-2" role="group" aria-label="Tipos de piel">
+                        <a href="#pro3" class="btn btn-outline-light">Piel seca</a>
+                        <a href="#pro2" class="btn btn-outline-light">Piel mixta</a>
+                        <a href="#pro1" class="btn btn-outline-light">Kit completo</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </main>
+    <section class="container align-items-center justify-content-center mt-5">
+        <div class="text-center mt-5">
+            <hr class="my-4 border-2 border-dark">
+            <h1 class="mb-3">Lo más Vendido</h1>
+            <hr class="my-4 border-2 border-dark">
+        </div>
+        <div class="row g-4 my-4 align-items-stretch">
+            <div class="col-12 col-md-4">
+                <div class="h-100 border border-2 rounded-3 p-4 text-center d-flex flex-column justify-content-center align-items-center" id="pro1">
+                    <img src="img/pro1.png" alt="pro1" class="img-fluid mb-3" style="max-height: 300px; object-fit: contain;">
+                    <h2 class="h4">Kit limpieza facial</h2>
+                    <p class="mb-0 text-muted">Kit completo para la limpieza facial diaria con ácido hialurónico.</p>
+                    <a href="contactos.html" class="btn btn-primary mt-3" >Pedir Ahora</a>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="h-100 border border-2 rounded-3 p-4 text-center d-flex flex-column justify-content-center align-items-center" id="pro2">
+                    <img src="img/pro2.png" alt="pro2" class="img-fluid mb-3" style="max-height: 300px; object-fit: contain;">
+                    <h2 class="h4">Limpieza Facial para piel mixta</h2>
+                    <p class="mb-0 text-muted">Kit de limpieza facial nocturna para pieles mixtas.</p>
+                    <a href="contactos.html" class="btn btn-primary mt-3" >Pedir Ahora</a>
+                </div>
+            </div>
+            <div class="col-12 col-md-4">
+                <div class="h-100 border border-2 rounded-3 p-4 text-center d-flex flex-column justify-content-center align-items-center" id="pro3">
+                    <img src="img/pro3.png" alt="pro3" class="img-fluid mb-3" style="max-height: 300px; object-fit: contain;">
+                    <h2 class="h4">Kit de Limpieza facial para piel seca</h2>
+                    <p class="mb-0 text-muted">Kit de limpieza facial suave e hidratante para pieles secas.</p>
+                    <a href="contactos.html" class="btn btn-primary mt-3" >Pedir Ahora</a>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+    <footer class="bg-dark text-white py-4">
+        <div class="container text-center">
+            <p class="mb-0">&copy; 2026 Alba Beauty. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
